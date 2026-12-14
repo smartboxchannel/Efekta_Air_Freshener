@@ -141,6 +141,7 @@ class EfektaAirFreshenerCluster0400Endpoint1(CustomCluster, IlluminanceMeasureme
             translation_key='Aerosol_can_triger_counting',
             fallback_name='Aerosol_can_triger_counting',
             unique_id_suffix='Aerosol_can_triger_counting',
+            unit='zilch',
     )
     .sensor(
         'aerosol_can_capasity',
@@ -149,6 +150,7 @@ class EfektaAirFreshenerCluster0400Endpoint1(CustomCluster, IlluminanceMeasureme
             translation_key='Aerosol_can_capasity',
             fallback_name='Aerosol_can_capasity',
             unique_id_suffix='Aerosol_can_capasity',
+            unit='%',
     )
     .number(
         'night_mode_on',
@@ -162,13 +164,17 @@ class EfektaAirFreshenerCluster0400Endpoint1(CustomCluster, IlluminanceMeasureme
             max_value=23.0,
             step=1.0,
     )
-    .binary_sensor(
+    .number(
         'night_mode_off',
             cluster_id=0x0400,
             endpoint_id=1,
             translation_key='Night_mode_off',
             fallback_name='Night_mode_off',
             unique_id_suffix='Night_mode_off',
+            unit='h',
+            min_value=0.0,
+            max_value=23.0,
+            step=1.0,
     )
     .add_to_registry()
 )
