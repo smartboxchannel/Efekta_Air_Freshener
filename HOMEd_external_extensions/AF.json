@@ -1,0 +1,189 @@
+{
+    "EFEKTA": [
+        {
+            "description": "Automatic Smart Air Freshener.",
+            "modelNames": [
+                "Efekta_Air_Freshener"
+            ],
+            "exposes": [
+                "switch",
+                "illuminance",
+                "battery",
+                "freshenerInterval",
+                "automaticModeByTime",
+                "automaticModeByLight",
+                "illuminanceReport",
+                "illuminanceBorder",
+                "aerosolCanReplacing",
+                "aerosolCanTrigerCounting",
+                "aerosolCanCapasity",
+                "nightModeOnoff",
+                "nightModeOn",
+                "nightModeOff",
+				"doubleZilch"
+            ],
+            "options": {
+                "customAttributes": {
+                    "illuminance": {
+                        "type": "value",
+                        "clusterId": 1024,
+                        "attributeId": 0,
+                        "dataType": 33
+                    },
+                    "freshenerInterval": {
+                        "type": "value",
+                        "clusterId": 1,
+                        "attributeId": 513,
+                        "dataType": 33,
+                        "action": true
+                    },
+                    "automaticModeByTime": {
+                        "type": "bool",
+                        "clusterId": 1,
+                        "attributeId": 258,
+                        "dataType": 16,
+                        "action": true
+                    },
+                    "automaticModeByLight": {
+                        "type": "bool",
+                        "clusterId": 1,
+                        "attributeId": 259,
+                        "dataType": 16,
+                        "action": true
+                    },
+                    "illuminanceReport": {
+                        "type": "bool",
+                        "clusterId": 1024,
+                        "attributeId": 913,
+                        "dataType": 16,
+                        "action": true
+                    },
+                    "illuminanceBorder": {
+                        "type": "value",
+                        "clusterId": 1024,
+                        "attributeId": 912,
+                        "dataType": 33,
+                        "action": true
+                    },
+                    "aerosolCanReplacing": {
+                        "type": "bool",
+                        "clusterId": 1,
+                        "attributeId": 659,
+                        "dataType": 16,
+                        "action": true
+                    },
+                    "aerosolCanTrigerCounting": {
+                        "type": "value",
+                        "clusterId": 1,
+                        "attributeId": 660,
+                        "dataType": 33
+                    },
+                    "aerosolCanCapasity": {
+                        "type": "value",
+                        "clusterId": 1,
+                        "attributeId": 658,
+                        "dataType": 32
+                    },
+                    "nightModeOnoff": {
+                        "type": "bool",
+                        "clusterId": 1024,
+                        "attributeId": 257,
+                        "dataType": 16,
+                        "action": true
+                    },
+                    "nightModeOn": {
+                        "type": "value",
+                        "clusterId": 1024,
+                        "attributeId": 261,
+                        "dataType": 32,
+                        "action": true
+                    },
+                    "nightModeOff": {
+                        "type": "value",
+                        "clusterId": 1024,
+                        "attributeId": 262,
+                        "dataType": 32,
+                        "action": true
+                    },
+					"doubleZilch": {
+                        "type": "bool",
+                        "clusterId": 1,
+                        "attributeId": 263,
+                        "dataType": 16,
+                        "action": true
+                    }
+                },
+				"switch": [
+                    "outlet"
+                ],
+                "illuminance": {
+                    "type": "sensor",
+                    "unit": "raw"
+                },
+				"freshenerInterval": {
+                    "type": "number",
+                    "min": 5,
+                    "max": 12,
+                    "unit": "min"
+                },
+                "automaticModeByTime": {
+                    "type": "toggle"
+                },
+                "automaticModeByLight": {
+                    "type": "toggle"
+                },
+                "illuminanceReport": {
+                    "type": "toggle"
+                },
+                "illuminanceBorder": {
+                    "type": "number",
+                    "min": 1,
+                    "max": 1000,
+                    "unit": "raw"
+                },
+                "aerosolCanReplacing": {
+                    "type": "toggle"
+                },
+                "aerosolCanTrigerCounting": {
+                    "type": "sensor",
+                    "unit": "zilch"
+                },
+                "aerosolCanCapasity": {
+                   "type": "sensor",
+                    "unit": "%"
+                },
+                "nightModeOnoff": {
+                    "type": "toggle"
+                },
+                "nightModeOn": {
+                    "type": "number",
+                    "min": 0,
+                    "max": 23,
+                    "unit": "h"
+                },
+                "nightModeOff": {
+                    "type": "number",
+                    "min": 0,
+                    "max": 23,
+                    "unit": "h"
+                },
+				"doubleZilch": {
+                    "type": "toggle"
+                }
+            }
+        },
+        {
+            "modelNames": [
+                "Efekta_Air_Freshener"
+            ],
+            "properties": [
+                "status",
+                "batteryPercentage"
+            ],
+			"actions": [
+                "status"
+            ],
+            "endpointId": 1
+        }
+    ]
+}
