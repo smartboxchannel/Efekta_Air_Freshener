@@ -30,7 +30,6 @@ const definition = {
                 configureReporting: false,
             }),
 			illuminance({
-				illuminance_raw: true,
                 access: 'STATE',
                 reporting: false,
             }),
