@@ -16,7 +16,7 @@ class EfektaAirFreshenerCluster0001Endpoint1(CustomCluster, PowerConfiguration):
         automatic_mode_by_time = ZCLAttributeDef(id=0x0102, type=t.Bool, access='rw')
         automatic_mode_by_light = ZCLAttributeDef(id=0x0103, type=t.Bool, access='rw')
         aerosol_can_replacing = ZCLAttributeDef(id=0x0293, type=t.Bool, access='rw')
-        aerosol_can_triger_counting = ZCLAttributeDef(id=0x0294, type=t.uint16_t, access='rw')
+        aerosol_can_trigger_counter = ZCLAttributeDef(id=0x0294, type=t.uint16_t, access='rw')
         aerosol_can_capasity = ZCLAttributeDef(id=0x0292, type=t.uint16_t, access='rw')
 
 class EfektaAirFreshenerCluster0400Endpoint1(CustomCluster, IlluminanceMeasurement):
@@ -135,7 +135,7 @@ class EfektaAirFreshenerCluster0400Endpoint1(CustomCluster, IlluminanceMeasureme
             unique_id_suffix='Night_mode_onoff',
     )
     .sensor(
-        'aerosol_can_triger_counting',
+        'aerosol_can_trigger_counter',
             cluster_id=0x0001,
             endpoint_id=1,
             translation_key='Aerosol_can_triger_counting',
