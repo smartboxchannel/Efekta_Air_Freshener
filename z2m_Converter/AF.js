@@ -51,12 +51,12 @@ const definition = {
                 access: "STATE_SET",
             }),
 			binary({
-                name: "double_zilch",
+                name: "double_spray",
                 valueOn: ["ON", 1],
                 valueOff: ["OFF", 0],
                 cluster: "genPowerCfg",
                 attribute: {ID: 0x0107, type: 0x10},
-                description: "Вouble zilch",
+                description: "Double spray mode",
                 access: "STATE_SET",
             }),
 			binary({
