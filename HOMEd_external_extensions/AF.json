@@ -15,7 +15,7 @@
                 "illuminanceReport",
                 "illuminanceBorder",
                 "aerosolCanReplacing",
-                "aerosolCanTrigerCounting",
+                "aerosolCanTriggerCounter",
                 "aerosolCanCapasity",
                 "nightModeOnoff",
                 "nightModeOn",
@@ -72,7 +72,7 @@
                         "dataType": 16,
                         "action": true
                     },
-                    "aerosolCanTrigerCounting": {
+                    "aerosolCanTriggerCounter": {
                         "type": "value",
                         "clusterId": 1,
                         "attributeId": 660,
@@ -144,7 +144,7 @@
                 "aerosolCanReplacing": {
                     "type": "toggle"
                 },
-                "aerosolCanTrigerCounting": {
+                "aerosolCanTriggerCounter": {
                     "type": "sensor",
                     "unit": "zilch"
                 },
