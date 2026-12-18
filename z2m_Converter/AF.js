@@ -105,7 +105,7 @@ const definition = {
                 access: "STATE_SET",
             }),
 			numeric({
-                name: 'aerosol_can_triger_counting',
+                name: 'aerosol_can_trigger_counter',
                 cluster: 'genPowerCfg',
                 attribute: {ID: 0x0294, type: 0x21},
                 description: 'How many times did the air freshener work',
