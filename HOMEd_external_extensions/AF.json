@@ -20,7 +20,7 @@
                 "nightModeOnoff",
                 "nightModeOn",
                 "nightModeOff",
-				"doubleZilch"
+				"doubleSpray"
             ],
             "options": {
                 "customAttributes": {
@@ -105,7 +105,7 @@
                         "dataType": 32,
                         "action": true
                     },
-					"doubleZilch": {
+					"doubleSpray": {
                         "type": "bool",
                         "clusterId": 1,
                         "attributeId": 263,
@@ -146,7 +146,7 @@
                 },
                 "aerosolCanTriggerCounter": {
                     "type": "sensor",
-                    "unit": "zilch"
+                    "unit": "trigger"
                 },
                 "aerosolCanCapasity": {
                    "type": "sensor",
@@ -167,7 +167,7 @@
                     "max": 23,
                     "unit": "h"
                 },
-				"doubleZilch": {
+				"doubleSpray": {
                     "type": "toggle"
                 }
             }
