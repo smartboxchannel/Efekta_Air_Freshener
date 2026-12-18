@@ -12,7 +12,7 @@ class EfektaAirFreshenerCluster0001Endpoint1(CustomCluster, PowerConfiguration):
 
     class AttributeDefs(PowerConfiguration.AttributeDefs):
         freshener_interval = ZCLAttributeDef(id=0x0201, type=t.uint16_t, access='rw')
-        double_zilch = ZCLAttributeDef(id=0x0107, type=t.Bool, access='rw')
+        double_spray = ZCLAttributeDef(id=0x0107, type=t.Bool, access='rw')
         automatic_mode_by_time = ZCLAttributeDef(id=0x0102, type=t.Bool, access='rw')
         automatic_mode_by_light = ZCLAttributeDef(id=0x0103, type=t.Bool, access='rw')
         aerosol_can_replacing = ZCLAttributeDef(id=0x0293, type=t.Bool, access='rw')
@@ -87,12 +87,12 @@ class EfektaAirFreshenerCluster0400Endpoint1(CustomCluster, IlluminanceMeasureme
             step=1.0,
     )
     .switch(
-        'double_zilch',
+        'double_spray',
             cluster_id=0x0001,
             endpoint_id=1,
-            translation_key='Double_zilch',
-            fallback_name='Double_zilch',
-            unique_id_suffix='Double_zilch',
+            translation_key='Double_spray',
+            fallback_name='Double_spray',
+            unique_id_suffix='Double_spray',
     )
     .switch(
         'automatic_mode_by_time',
@@ -138,10 +138,10 @@ class EfektaAirFreshenerCluster0400Endpoint1(CustomCluster, IlluminanceMeasureme
         'aerosol_can_trigger_counter',
             cluster_id=0x0001,
             endpoint_id=1,
-            translation_key='Aerosol_can_triger_counting',
-            fallback_name='Aerosol_can_triger_counting',
-            unique_id_suffix='Aerosol_can_triger_counting',
-            unit='zilch',
+            translation_key='Aerosol_can_trigger_counter',
+            fallback_name='Aerosol_can_trigger_counter',
+            unique_id_suffix='Aerosol_can_trigger_counter',
+            unit='triggers',
     )
     .sensor(
         'aerosol_can_capasity',
