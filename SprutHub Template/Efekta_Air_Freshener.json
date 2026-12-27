@@ -1,0 +1,356 @@
+{
+  "name": "Efekta Air Freshener",
+  "manufacturer": "EfektaLab",
+  "model": "Efekta_Air_Freshener",
+  "manufacturerIds": [
+    "EfektaLab"
+  ],
+  "modelIds": [
+    "Efekta_Air_Freshener"
+  ],
+  "catalogId": 0,
+  "template": [
+    "/_Battery/BatteryPercentageRemaining.json"
+  ],
+  "init": [
+    {
+      "zcl": [
+        {
+          "endpoint": 1,
+          "cluster": "0001_PowerConfiguration",
+          "attribute": "0201_Custom",
+          "zclDataType": "UNSIGNED_16_BIT_INTEGER"
+        },
+        {
+          "endpoint": 1,
+          "cluster": "0001_PowerConfiguration",
+          "attribute": "0107_Custom",
+          "zclDataType": "BOOLEAN"
+        },
+        {
+          "endpoint": 1,
+          "cluster": "0001_PowerConfiguration",
+          "attribute": "0102_Custom",
+          "zclDataType": "BOOLEAN"
+        },
+        {
+          "endpoint": 1,
+          "cluster": "0001_PowerConfiguration",
+          "attribute": "0103_Custom",
+          "zclDataType": "BOOLEAN"
+        },
+        {
+          "endpoint": 1,
+          "cluster": "0400_IlluminanceMeasurement",
+          "attribute": "0391_Custom",
+          "zclDataType": "BOOLEAN"
+        },
+        {
+          "endpoint": 1,
+          "cluster": "0400_IlluminanceMeasurement",
+          "attribute": "0390_Custom",
+          "zclDataType": "UNSIGNED_16_BIT_INTEGER"
+        },
+        {
+          "endpoint": 1,
+          "cluster": "0001_PowerConfiguration",
+          "attribute": "0293_Custom",
+          "zclDataType": "BOOLEAN"
+        },
+        {
+          "endpoint": 1,
+          "cluster": "0001_PowerConfiguration",
+          "attribute": "0294_Custom",
+          "zclDataType": "UNSIGNED_16_BIT_INTEGER"
+        },
+        {
+          "endpoint": 1,
+          "cluster": "0001_PowerConfiguration",
+          "attribute": "0292_Custom",
+          "zclDataType": "UNSIGNED_8_BIT_INTEGER"
+        },
+        {
+          "endpoint": 1,
+          "cluster": "0400_IlluminanceMeasurement",
+          "attribute": "0101_Custom",
+          "zclDataType": "UNSIGNED_16_BIT_INTEGER"
+        },
+        {
+          "endpoint": 1,
+          "cluster": "0400_IlluminanceMeasurement",
+          "attribute": "0105_Custom",
+          "zclDataType": "UNSIGNED_8_BIT_INTEGER"
+        },
+        {
+          "endpoint": 1,
+          "cluster": "0400_IlluminanceMeasurement",
+          "attribute": "0106_Custom",
+          "zclDataType": "UNSIGNED_8_BIT_INTEGER"
+        }
+      ]
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0006_OnOff",
+          "attribute": "0000_OnOff"
+        }
+      ],
+      "bind": false,
+      "report": false
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "000A_Time",
+          "attribute": "0007_LocalTime"
+        }
+      ],
+      "bind": false,
+      "report": false
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0400_IlluminanceMeasurement",
+          "attribute": "0000_MeasuredValue"
+        }
+      ],
+      "bind": false,
+      "report": false
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0001_PowerConfiguration",
+          "attribute": "0020_BatteryVoltage"
+        }
+      ],
+      "bind": false,
+      "report": false
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0001_PowerConfiguration",
+          "attribute": "0021_BatteryPercentageRemaining"
+        }
+      ],
+      "bind": false,
+      "report": false
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0001_PowerConfiguration",
+          "attribute": "003E_BatteryAlarmState"
+        }
+      ],
+      "bind": false,
+      "report": false
+    }
+  ],
+  "services": [
+    {
+      "type": "Switch",
+      "name": "Освежить",
+      "characteristics": [
+        {
+          "type": "On",
+          "link": [
+            {
+              "endpoint": 1,
+              "cluster": "0006_OnOff",
+              "attribute": "0000_OnOff"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "LightSensor",
+      "characteristics": [
+        {
+          "type": "CurrentAmbientLightLevel",
+          "link": [
+            {
+              "endpoint": 2,
+              "cluster": "0400_IlluminanceMeasurement",
+              "attribute": "0000_MeasuredValue"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "options": [
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0001_PowerConfiguration",
+          "attribute": "0201_Custom"
+        }
+      ],
+      "name": "Интервал прысков освежителя, в минутах",
+      "type": "Integer",
+      "unit": "мин.",
+      "value": 5,
+      "minValue": 120,
+      "maxValue": 600,
+      "minStep": 1
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0001_PowerConfiguration",
+          "attribute": "0107_Custom"
+        }
+      ],
+      "name": "Двойное распыление",
+      "type": "Boolean",
+      "value": true
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0001_PowerConfiguration",
+          "attribute": "0102_Custom"
+        }
+      ],
+      "name": "Авторежим по времени",
+      "type": "Boolean",
+      "value": true
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0001_PowerConfiguration",
+          "attribute": "0103_Custom"
+        }
+      ],
+      "name": "Авторежим по освещенности",
+      "type": "Boolean",
+      "value": true
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0400_IlluminanceMeasurement",
+          "attribute": "0391_Custom"
+        }
+      ],
+      "name": "Отчет по освещенности",
+      "type": "Boolean",
+      "value": true
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0400_IlluminanceMeasurement",
+          "attribute": "0390_Custom"
+        }
+      ],
+      "name": "Порог срабатывания",
+      "description": "Единицы в RAW",
+      "type": "Integer",
+      "unit": "мин.",
+      "value": 15,
+      "minValue": 1,
+      "maxValue": 1000,
+      "minStep": 1
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0001_PowerConfiguration",
+          "attribute": "0293_Custom"
+        }
+      ],
+      "name": "Замена баллона",
+      "type": "Boolean",
+      "value": true
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0001_PowerConfiguration",
+          "attribute": "0294_Custom"
+        }
+      ],
+      "name": "Счетчик распылений",
+      "type": "Integer",
+      "write": false,
+      "value": 0,
+      "inputType": "STATUS"
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0001_PowerConfiguration",
+          "attribute": "0292_Custom"
+        }
+      ],
+      "name": "Заполненость балона",
+      "type": "Integer",
+      "unit": "%",
+      "write": false,
+      "value": 0,
+      "inputType": "STATUS"
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0400_IlluminanceMeasurement",
+          "attribute": "0101_Custom"
+        }
+      ],
+      "name": "Включение ночного режима",
+      "type": "Boolean",
+      "value": false
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0400_IlluminanceMeasurement",
+          "attribute": "0105_Custom"
+        }
+      ],
+      "name": "Установка начала работы ночного режима",
+      "type": "Integer",
+      "value": 22,
+      "minValue": 0,
+      "maxValue": 23
+    },
+    {
+      "link": [
+        {
+          "endpoint": 1,
+          "cluster": "0400_IlluminanceMeasurement",
+          "attribute": "0106_Custom"
+        }
+      ],
+      "name": "Установка конца работы ночного режима",
+      "type": "Integer",
+      "value": 6,
+      "minValue": 0,
+      "maxValue": 23
+    }
+  ]
+}
